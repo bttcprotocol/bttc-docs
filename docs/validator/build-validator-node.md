@@ -180,6 +180,7 @@ bash setup.sh
 Switch to the `bttc` directory and run the setup script:
 
 ```
+cd ~/node/bttc
 bash setup.sh
 ```
 
